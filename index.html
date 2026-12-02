@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya Sharma | Data Analyst &amp; Business Intelligence Analyst Portfolio</title>
+  <meta name="description" content="Explore Aditya Sharma's Data Analyst portfolio featuring SQL, Python, Power BI, Excel, Tableau, Oracle CC&amp;B, and interactive analytics projects.">
+  <meta name="keywords" content="Aditya Sharma, Data Analyst, Business Intelligence Analyst, MIS Analyst, SQL, MySQL, Python, Power BI, Tableau, Advanced Excel, Power Query, Oracle CC&amp;B, Portfolio, Meerut">
+  <meta name="author" content="Aditya Sharma">
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aditya Sharma | Data Analyst &amp; Business Intelligence Analyst Portfolio">
+  <meta property="og:description" content="Explore Aditya Sharma's Data Analyst portfolio featuring SQL, Python, Power BI, Excel, Tableau, Oracle CC&amp;B, and interactive analytics projects.">
+  <meta property="og:image" content="./assets/images/profile.png">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563EB'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='system-ui,sans-serif' font-size='26' font-weight='700'%3EAS%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Plus Jakarta Sans (Display), DM Sans (Body), JetBrains Mono (Tabular Metrics) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Navigation Bar (Clean 3-Zone Contract) -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-wordmark">Aditya Sharma</a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./Aditya_Sharma.pdf" download="Aditya_Sharma.pdf" class="btn btn-primary btn-sm header-resume-btn">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Download Resume</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" hidden>
+      <nav class="container mobile-nav-inner" aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link" data-section="home">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-section="about">About</a></li>
+          <li><a href="#experience" class="mobile-nav-link" data-section="experience">Experience</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#education" class="mobile-nav-link" data-section="education">Education</a></li>
+          <li><a href="#certifications" class="mobile-nav-link" data-section="certifications">Certifications</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+        </ul>
+        <div class="mobile-nav-footer">
+          <a href="./Aditya_Sharma.pdf" download="Aditya_Sharma.pdf" class="btn btn-primary btn-full">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>Download Resume (PDF)</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">Aditya Sharma</h1>
+          <p class="hero-roles">
+            <span>Data Analyst</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>Business Intelligence Analyst</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>MIS Analyst</span>
+          </p>
+          <p class="hero-location">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Meerut, Uttar Pradesh, India</span>
+          </p>
+
+          <p class="hero-tagline">Transforming Data into Meaningful Business Insights.</p>
+          <p class="hero-supporting">
+            Turning complex data into actionable insights through SQL, Python, Power BI, Excel, and Business Intelligence.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>Explore My Projects</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a href="./Aditya_Sharma.pdf" download="Aditya_Sharma.pdf" class="btn btn-secondary btn-lg">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social Media Links">
+            <a href="https://www.linkedin.com/in/adityakaushik-mrt/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="LinkedIn profile of Aditya Sharma">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+            </a>
+            <a href="https://github.com/Adityakaushik-mrt" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="GitHub profile of Aditya Sharma">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/adikaushik9412" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram profile of Aditya Sharma">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+              </svg>
+            </a>
+            <a href="mailto:adityakaushikmrt9560@gmail.com" class="social-icon-link" aria-label="Send email to Aditya Sharma">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-photo-frame">
+            <img
+              src="./assets/images/profile.png"
+              data-fallback="https://i.ibb.co/GL7JFxf/bg1.png"
+              alt="Portrait of Aditya Sharma, Data Analyst and Business Intelligence Analyst"
+              class="hero-photo"
+              width="310"
+              height="310"
+              referrerpolicy="no-referrer"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Professional background, technical foundation, and career direction</p>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-prose">
+            <p>
+              Oracle CC&amp;B professional with <strong>7+ years of experience</strong> in support, data analysis, and the utility domain, most recently working on the Oracle CC&amp;B platform covering billing, meter management, field activities, and rates.
+            </p>
+            <p>
+              Skilled in <strong>SQL, MySQL, Python, Power BI, Tableau, Advanced Excel, and Power Query</strong> for data analysis, business intelligence, and process optimization, with proven strengths in requirements gathering, functional testing, and documentation.
+            </p>
+            <p>
+              Certified in SQL, Python, Power Query, Advanced Excel, AI in Data Analysis, and Oracle CC&amp;B 2 Implementation. Seeking Data Analyst and Business Intelligence opportunities in IT and software services, with a long-term career goal of becoming a <strong>Data Scientist</strong>.
+            </p>
+          </div>
+
+          <div class="highlights-grid">
+            <article class="highlight-card">
+              <div class="card-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="7" width="20" height="14" rx="2"/>
+                  <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+                </svg>
+              </div>
+              <h3 class="highlight-title">7+ Years Professional Experience</h3>
+              <p class="highlight-desc">Background spanning application support, analytical reporting, and enterprise utility operations.</p>
+            </article>
+
+            <article class="highlight-card">
+              <div class="card-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="18" y1="20" x2="18" y2="10"/>
+                  <line x1="12" y1="20" x2="12" y2="4"/>
+                  <line x1="6" y1="20" x2="6" y2="14"/>
+                </svg>
+              </div>
+              <h3 class="highlight-title">Data Analytics &amp; Business Intelligence</h3>
+              <p class="highlight-desc">SQL, MySQL, Python, Power BI, Tableau, Advanced Excel, and Power Query for actionable reporting.</p>
+            </article>
+
+            <article class="highlight-card">
+              <div class="card-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                </svg>
+              </div>
+              <h3 class="highlight-title">Oracle Utilities CC&amp;B Expertise</h3>
+              <p class="highlight-desc">Hands-on utility domain knowledge across billing, meter management, field activities, and rates.</p>
+            </article>
+
+            <article class="highlight-card">
+              <div class="card-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                </svg>
+              </div>
+              <h3 class="highlight-title">Continuous Learning &amp; Development</h3>
+              <p class="highlight-desc">Multi-certified across analytics platforms and steadily progressing toward Data Science.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WORK EXPERIENCE – PROFESSIONAL TIMELINE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Work Experience</h2>
+          <p class="section-subtitle">Chronological career progression across enterprise support, operations, and analytics</p>
+        </div>
+
+        <ol class="experience-timeline" aria-label="Work Experience Timeline">
+          <li class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="7" width="20" height="14" rx="2"/>
+                <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+              </svg>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-company">RT Network Solution Pvt. Ltd.</h3>
+                  <p class="timeline-role">Application Support Executive</p>
+                </div>
+                <p class="timeline-duration">September 2014 – January 2016</p>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 21h18"/>
+                <path d="M5 21V7l8-4v18"/>
+                <path d="M19 21V11l-6-4"/>
+              </svg>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-company">HCL Comnet Pvt. Ltd.</h3>
+                  <p class="timeline-role">Executive</p>
+                </div>
+                <p class="timeline-duration">January 2016 – November 2021</p>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 3v18h18"/>
+                <path d="M18 9l-5 5-4-4-3 3"/>
+              </svg>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-company">Quess Corp Pvt. Ltd.</h3>
+                  <p class="timeline-role">Analyst</p>
+                </div>
+                <p class="timeline-duration">November 2021 – October 2022</p>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-marker timeline-marker-current" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-company">Freelancing</h3>
+                  <p class="timeline-role">Freelance Work</p>
+                </div>
+                <p class="timeline-duration">October 2022 – Present</p>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Technical Skills &amp; Expertise</h2>
+          <p class="section-subtitle">Core analytical tools, business intelligence platforms, and enterprise technologies</p>
+        </div>
+
+        <div class="skills-categories">
+          <!-- Category 1 -->
+          <div class="skill-category-block">
+            <h3 class="skill-category-title">Data Analysis &amp; Programming</h3>
+            <div class="skills-grid">
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                </span>
+                <span class="skill-name">SQL</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                </span>
+                <span class="skill-name">MySQL</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </span>
+                <span class="skill-name">Python</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                </span>
+                <span class="skill-name">Exploratory Data Analysis (EDA)</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+                </span>
+                <span class="skill-name">Data Cleaning</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+                </span>
+                <span class="skill-name">Data Transformation</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2 -->
+          <div class="skill-category-block">
+            <h3 class="skill-category-title">Business Intelligence &amp; Visualization</h3>
+            <div class="skills-grid">
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                </span>
+                <span class="skill-name">Microsoft Power BI</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+                </span>
+                <span class="skill-name">Tableau</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                </span>
+                <span class="skill-name">Dashboard Development</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M19 9l-5 5-4-4-3 3"/></svg>
+                </span>
+                <span class="skill-name">Data Visualization</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </span>
+                <span class="skill-name">Business Intelligence</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3 -->
+          <div class="skill-category-block">
+            <h3 class="skill-category-title">Microsoft Excel</h3>
+            <div class="skills-grid">
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="16" y2="17"/></svg>
+                </span>
+                <span class="skill-name">Advanced Excel</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                </span>
+                <span class="skill-name">Power Query</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                </span>
+                <span class="skill-name">MIS Reporting</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                </span>
+                <span class="skill-name">Data Analysis and Reporting</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4 -->
+          <div class="skill-category-block">
+            <h3 class="skill-category-title">Enterprise Platforms</h3>
+            <div class="skills-grid">
+              <div class="skill-card skill-card-wide">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                </span>
+                <span class="skill-name">Oracle Utilities Customer Care and Billing (CC&amp;B)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECT PORTFOLIO SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="projects-top-bar">
+          <div class="projects-heading-group">
+            <h2 class="section-title">Explore My Projects</h2>
+            <p class="section-subtitle">
+              Real-world analytics dashboards, exploratory data analysis, and SQL business problem solving
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span id="project-count-label" class="project-count-text" data-testid="project-count">4 Projects</span>
+            </p>
+          </div>
+
+          <div class="projects-toolbar-actions">
+            <button type="button" id="open-add-project-btn" class="btn btn-primary">
+              <span>+ Add New Project</span>
+            </button>
+            <button type="button" id="export-projects-btn" class="btn btn-secondary">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Export Updated Projects</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="filter-bar" id="project-filter-bar" role="group" aria-label="Filter projects by category">
+          <!-- Populated dynamically by script.js -->
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="projects-grid" id="projects-grid" data-testid="projects-grid">
+          <!-- Rendered safely via Vanilla JS DOM APIs -->
+        </div>
+
+        
+    <!-- 6. EDUCATION SECTION -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">Academic qualification</p>
+        </div>
+
+        <article class="education-card">
+          <div class="education-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+          </div>
+          <div class="education-body">
+            <div class="education-top">
+              <div>
+                <h3 class="education-degree">Bachelor of Technology (B.Tech)</h3>
+                <p class="education-branch">Electronics and Communication Engineering</p>
+              </div>
+              <p class="education-year">Graduated 2014</p>
+            </div>
+            <p class="education-university">Dr. A.P.J. Abdul Kalam Technical University (AKTU)</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATIONS SECTION -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Certifications &amp; Professional Learning</h2>
+          <p class="section-subtitle">Verified credentials across analytics tools, programming, business intelligence, and Oracle CC&amp;B</p>
+        </div>
+
+        <div class="certifications-grid">
+          <article class="cert-card">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            </div>
+            <h3 class="cert-title">Oracle Utilities Customer Care and Billing 2 – Certified Implementation Specialist</h3>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <h3 class="cert-title">SQL Certification</h3>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="cert-title">Python Certification</h3>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3 class="cert-title">Power Query Certification</h3>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+            </div>
+            <h3 class="cert-title">Advanced Excel Certification</h3>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4z"/><line x1="9" y1="14" x2="9.01" y2="14"/><line x1="15" y1="14" x2="15.01" y2="14"/></svg>
+            </div>
+            <h3 class="cert-title">AI in Data Analysis Certification</h3>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+            </div>
+            <h3 class="cert-title">Tableau Certification</h3>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h3 class="cert-title">Power BI Certification</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT SECTION -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">
+            I'm open to Data Analyst, Business Intelligence, MIS Analyst, and analytics-related opportunities. Feel free to connect with me.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Details -->
+          <div class="contact-details-card">
+            <h3 class="contact-card-heading">Direct Contact</h3>
+            <p class="contact-owner-name">Aditya Sharma</p>
+            <p class="contact-owner-location">Meerut, Uttar Pradesh, India</p>
+
+            <ul class="contact-list">
+              <li>
+                <a href="mailto:adityakaushikmrt9560@gmail.com" class="contact-link-row">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+                  </span>
+                  <span class="contact-link-text">
+                    <span class="contact-label">Email</span>
+                    <span class="contact-value">adityakaushikmrt9560@gmail.com</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="tel:+919560119194" class="contact-link-row">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  </span>
+                  <span class="contact-link-text">
+                    <span class="contact-label">Phone</span>
+                    <span class="contact-value">+91 9560119194</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/adityakaushik-mrt/" target="_blank" rel="noopener noreferrer" class="contact-link-row">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                  </span>
+                  <span class="contact-link-text">
+                    <span class="contact-label">LinkedIn</span>
+                    <span class="contact-value">linkedin.com/in/adityakaushik-mrt</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/Adityakaushik-mrt" target="_blank" rel="noopener noreferrer" class="contact-link-row">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                  </span>
+                  <span class="contact-link-text">
+                    <span class="contact-label">GitHub</span>
+                    <span class="contact-value">github.com/Adityakaushik-mrt</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/adikaushik9412" target="_blank" rel="noopener noreferrer" class="contact-link-row">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+                  </span>
+                  <span class="contact-link-text">
+                    <span class="contact-label">Instagram</span>
+                    <span class="contact-value">instagram.com/adikaushik9412</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Me Form (Web3Forms + FormSubmit Integration) -->
+          <div class="contact-form-card">
+            <h3 class="contact-card-heading">Send a Message</h3>
+            <form
+              id="contact-form"
+              action="https://formsubmit.co/adityakaushikmrt9560@gmail.com"
+              method="POST"
+              novalidate
+            >
+              <!-- Web3Forms public access key (scoped for static sites) -->
+              <input type="hidden" name="access_key" value="7087e9c4-0e08-444a-9642-971b965c6bbd">
+
+              <!-- Honeypot field for spam protection -->
+              <div class="honeypot-field" aria-hidden="true">
+                <label for="contact-honey">Leave this field empty</label>
+                <input type="text" id="contact-honey" name="botcheck" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-field">
+                <label for="contact-name" class="form-label">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
+                <input type="text" id="contact-name" name="name" class="form-input" placeholder="Your full name" autocomplete="name" required>
+                <p class="field-error" id="contact-name-error" role="alert"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email" class="form-label">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
+                <input type="email" id="contact-email" name="email" class="form-input" placeholder="you@company.com" autocomplete="email" required>
+                <p class="field-error" id="contact-email-error" role="alert"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-subject" class="form-label">Phone Number / Subject <span class="required-mark" aria-hidden="true">*</span></label>
+                <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="e.g., Data Analyst Role or +91 98XXXXXX00" required>
+                <p class="field-error" id="contact-subject-error" role="alert"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message" class="form-label">Message <span class="required-mark" aria-hidden="true">*</span></label>
+                <textarea id="contact-message" name="message" rows="4" class="form-input form-textarea" placeholder="Share details about the opportunity or project..." required></textarea>
+                <p class="field-error" id="contact-message-error" role="alert"></p>
+              </div>
+
+              <div id="contact-status" class="form-status" role="status" aria-live="polite" hidden></div>
+
+              <button type="submit" id="contact-submit-btn" class="btn btn-primary btn-full">
+                <span class="btn-label">Send Message</span>
+              </button>
+
+              <p class="form-activation-note">
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <p class="footer-name">Aditya Sharma</p>
+        <p class="footer-roles">Data Analyst · Business Intelligence Analyst · MIS Analyst</p>
+        <div class="footer-resume-wrap">
+          <a href="./Aditya_Sharma.pdf" download="Aditya_Sharma.pdf" class="footer-resume-link">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>Download Resume (Aditya_Sharma.pdf)</span>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer Quick Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials" aria-label="Footer Social Links">
+        <a href="https://www.linkedin.com/in/adityakaushik-mrt/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        </a>
+        <a href="https://github.com/Adityakaushik-mrt" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/adikaushik9412" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+        </a>
+        <a href="mailto:adityakaushikmrt9560@gmail.com" class="social-icon-link" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="copyright-text">© <span id="copyright-year">2026</span> Aditya Sharma. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: PROJECT PREVIEW LIGHTBOX -->
+  <div class="modal-backdrop" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="preview-modal-title" hidden>
+    <div class="modal-dialog modal-lightbox">
+      <div class="modal-header">
+        <div>
+          <h3 id="preview-modal-title" class="modal-title">Project Preview</h3>
+          <p id="preview-modal-subtitle" class="modal-subtitle"></p>
+        </div>
+        <button type="button" class="modal-close-btn" id="close-preview-modal" aria-label="Close project preview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <img id="preview-modal-img" src="" alt="" class="lightbox-image" referrerpolicy="no-referrer">
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: ADD NEW PROJECT FORM -->
+  <div class="modal-backdrop" id="add-project-modal" role="dialog" aria-modal="true" aria-labelledby="add-project-modal-title" hidden>
+    <div class="modal-dialog modal-form">
+      <div class="modal-header">
+        <div>
+          <h3 id="add-project-modal-title" class="modal-title">Add New Project</h3>
+          <p class="modal-subtitle">Saved to this browser's localStorage. Export JSON to publish permanently.</p>
+        </div>
+        <button type="button" class="modal-close-btn" id="close-add-project-modal" aria-label="Close add project form">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <form id="add-project-form" class="modal-body" novalidate>
+        <div class="form-field">
+          <label for="project-title-input" class="form-label">Project Title <span class="required-mark" aria-hidden="true">*</span></label>
+          <input type="text" id="project-title-input" name="title" class="form-input" placeholder="e.g., Retail Sales KPI Dashboard" required>
+          <p class="field-error" id="project-title-error" role="alert"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="project-category-input" class="form-label">Category <span class="required-mark" aria-hidden="true">*</span></label>
+          <select id="project-category-input" name="category" class="form-input" required>
+            <option value="">Select a category</option>
+            <option value="SQL">SQL</option>
+            <option value="Power BI">Power BI</option>
+            <option value="Excel">Excel</option>
+            <option value="Python">Python</option>
+            <option value="Tableau">Tableau</option>
+          </select>
+          <p class="field-error" id="project-category-error" role="alert"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="project-description-input" class="form-label">Project Description <span class="required-mark" aria-hidden="true">*</span></label>
+          <textarea id="project-description-input" name="description" rows="3" class="form-input form-textarea" placeholder="Describe the business problem, dataset, and key analytical findings..." required></textarea>
+          <p class="field-error" id="project-description-error" role="alert"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="project-preview-url-input" class="form-label">Preview Image URL <span class="optional-label">(optional)</span></label>
+          <input type="url" id="project-preview-url-input" name="previewImageUrl" class="form-input" placeholder="https://... or ./assets/images/dashboard.png">
+          <p class="field-error" id="project-preview-url-error" role="alert"></p>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="project-github-url-input" class="form-label">GitHub Repository Link <span class="optional-label">(optional)</span></label>
+            <input type="url" id="project-github-url-input" name="githubUrl" class="form-input" placeholder="https://github.com/username/repo">
+            <p class="field-error" id="project-github-url-error" role="alert"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="project-live-url-input" class="form-label">Live Demo / Dashboard Link <span class="optional-label">(optional)</span></label>
+            <input type="url" id="project-live-url-input" name="liveDemoUrl" class="form-input" placeholder="https://...">
+            <p class="field-error" id="project-live-url-error" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="modal-footer-actions">
+          <button type="button" id="cancel-add-project-btn" class="btn btn-secondary">Cancel</button>
+          <button type="submit" id="save-project-btn" class="btn btn-primary">Save Project</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 3: DELETE CONFIRMATION -->
+  <div class="modal-backdrop" id="delete-confirm-modal" role="dialog" aria-modal="true" aria-labelledby="delete-modal-title" hidden>
+    <div class="modal-dialog modal-compact">
+      <div class="modal-header">
+        <h3 id="delete-modal-title" class="modal-title">Delete Added Project</h3>
+        <button type="button" class="modal-close-btn" id="close-delete-modal" aria-label="Close delete confirmation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="delete-confirm-message" class="delete-confirm-text">
+          Are you sure you want to delete this project from your browser storage?
+        </p>
+        <div class="modal-footer-actions">
+          <button type="button" id="cancel-delete-btn" class="btn btn-secondary">Cancel</button>
+          <button type="button" id="confirm-delete-btn" class="btn btn-danger">Delete Project</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="./script.js"></script>
+</body>
+</html>

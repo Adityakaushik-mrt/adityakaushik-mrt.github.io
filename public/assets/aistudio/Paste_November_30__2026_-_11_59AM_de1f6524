@@ -1,0 +1,1045 @@
+# MASTER PROMPT: BUILD A PROFESSIONAL DATA ANALYST PORTFOLIO WEBSITE
+
+## 1. YOUR ROLE
+
+Act as an expert Senior Frontend Developer, UI/UX Designer, JavaScript Developer, and Data Analytics Portfolio Designer.
+
+Build a complete, modern, professional, responsive, and interactive personal portfolio website for a Data Analyst using ONLY:
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+The website must be completely compatible with GitHub Pages hosting.
+
+Do not use React, Angular, Vue, Next.js, backend frameworks, or paid services.
+
+The final website must be production-ready, lightweight, SEO-friendly, accessible, and easy to maintain.
+
+## 2. WEBSITE OWNER – PERSONAL INFORMATION
+
+Full Name: Aditya Sharma
+
+Professional Titles:
+- Data Analyst
+- Business Intelligence Analyst
+- MIS Analyst
+
+Profile Photo:
+https://ibb.co/3q1skr5
+
+Important: This is a photo-sharing page, not necessarily a direct image URL. Resolve the actual image URL before using it in an HTML img element. If the direct image cannot be resolved, provide a clearly marked replaceable image path.
+
+Location:
+Meerut, Uttar Pradesh, India
+
+### Professional Summary
+
+Oracle CC&B professional with 7+ years of experience in support, data analysis, and the utility domain, most recently working on the Oracle CC&B platform covering billing, meter management, field activities, and rates.
+
+Skilled in MySQL and Excel for data analysis and process optimization, with proven strengths in requirements gathering, functional testing, and documentation.
+
+Certified in SQL, Python, Power Query, Advanced Excel, AI in Data Analysis, and Oracle CC&B 2 Implementation.
+
+Seeking Data Analyst and Business Intelligence opportunities in IT and software services, with a long-term career goal of becoming a Data Scientist.
+
+### Hero Section Tagline
+
+"Transforming Data into Meaningful Business Insights."
+
+Supporting text:
+
+"Turning complex data into actionable insights through SQL, Python, Power BI, Excel, and Business Intelligence."
+
+Add two prominent CTA buttons:
+
+1. Explore My Projects
+2. Download Resume
+
+Also include a smaller Contact Me button.
+
+## 3. DESIGN AND COLOR THEME
+
+Create a premium, corporate-style LIGHT THEME portfolio.
+
+Preferred design:
+
+- Main background: White (#FFFFFF)
+- Secondary background: Light Grey (#F4F7FB)
+- Primary accent: Professional Blue (#2563EB)
+- Secondary accent: Sky Blue (#0EA5E9)
+- Main text: Dark Navy (#172554)
+- Secondary text: Grey (#64748B)
+- Cards: White with subtle shadows
+- Borders: Light Grey
+- Buttons: Professional Blue
+
+Design characteristics:
+
+- Modern and minimal.
+- Professional corporate appearance.
+- Clean typography.
+- Rounded cards.
+- Subtle hover animations.
+- Consistent spacing.
+- Attractive icons.
+- Smooth transitions.
+- Excellent readability.
+
+Use a modern Google Font such as Inter, Poppins, or Plus Jakarta Sans.
+
+Do not overuse gradients, animations, or decorative elements.
+
+## 4. HERO SECTION – IMPORTANT LAYOUT
+
+Create an impressive first-screen Hero Section.
+
+Desktop layout:
+
+Use a balanced two-column design.
+
+LEFT SIDE:
+- Greeting: "Hello, I'm"
+- Large heading: "Aditya Sharma"
+- Professional titles.
+- Short professional introduction.
+- Explore Projects button.
+- Download Resume button.
+- Social media icons.
+
+RIGHT SIDE:
+- Large professional profile picture.
+- Desktop image dimensions: 280px–340px.
+- Circular or softly rounded rectangular framing.
+- Clean professional border.
+- Subtle shadow.
+- Appropriate object-fit: cover.
+
+CRITICAL DESIGN REQUIREMENT:
+
+The profile picture must be the primary visual element on the right side.
+
+Do NOT place dashboard mockups, KPI cards, analytics charts, insight cards, or floating dashboard elements beside the profile photo.
+
+Keep the hero section clean, balanced, professional, and focused on the person.
+
+Mobile layout:
+
+- Profile picture should appear above or below the introduction.
+- Maintain good spacing.
+- Avoid horizontal scrolling.
+- Keep CTA buttons accessible.
+
+## 5. NAVIGATION AND WEBSITE STRUCTURE
+
+Create a responsive navigation bar with these main sections:
+
+1. Home
+2. About
+3. Experience
+4. Skills
+5. Projects
+6. Education
+7. Certifications
+8. Contact
+
+The navigation should:
+
+- Use smooth scrolling.
+- Highlight the active section.
+- Include a mobile hamburger menu.
+- Close the mobile menu after selecting a section.
+- Remain visually clean.
+- Support keyboard navigation.
+
+## 6. ABOUT ME SECTION
+
+Heading: "About Me"
+
+Use the professional summary provided above.
+
+Include a concise professional introduction covering:
+
+- 7+ years of professional experience.
+- Oracle Utilities CC&B domain expertise.
+- Data analysis and business intelligence.
+- SQL and MySQL.
+- Python.
+- Power BI and Tableau.
+- Advanced Excel and Power Query.
+- Career objective of becoming a Data Scientist.
+
+Add four professional highlight cards:
+
+1. 7+ Years Professional Experience
+2. Data Analytics & Business Intelligence
+3. Oracle Utilities CC&B Expertise
+4. Continuous Learning & Development
+
+Do not invent employment achievements or numerical accomplishments.
+
+## 7. WORK EXPERIENCE – PROFESSIONAL TIMELINE
+
+Create a visually attractive vertical Experience Timeline or Experience Cards section.
+
+Display the following four experiences in chronological order.
+
+### Experience 1
+
+Company: RT Network Solution Pvt. Ltd.
+
+Designation: Application Support Executive
+
+Duration: September 2014 – January 2016
+
+### Experience 2
+
+Company: HCL Comnet Pvt. Ltd.
+
+Designation: Executive
+
+Duration: January 2016 – November 2021
+
+### Experience 3
+
+Company: Quess Corp Pvt. Ltd.
+
+Designation: Analyst
+
+Duration: November 2021 – October 2022
+
+### Experience 4
+
+Company: Freelancing
+
+Designation: Freelance Work
+
+Duration: October 2022 – Present
+
+Display:
+
+- Company name.
+- Designation.
+- Employment duration.
+- Timeline connector.
+- Appropriate company or professional icons.
+
+Important:
+
+Do not invent job responsibilities, company descriptions, or achievements.
+
+Use the exact company names, designations, and employment periods supplied above.
+
+## 8. TECHNICAL SKILLS SECTION
+
+Heading: "Technical Skills & Expertise"
+
+Create an attractive grid of skill cards with professional icons.
+
+Include:
+
+### Data Analysis & Programming
+- SQL
+- MySQL
+- Python
+- Exploratory Data Analysis (EDA)
+- Data Cleaning
+- Data Transformation
+
+### Business Intelligence & Visualization
+- Microsoft Power BI
+- Tableau
+- Dashboard Development
+- Data Visualization
+- Business Intelligence
+
+### Microsoft Excel
+- Advanced Excel
+- Power Query
+- MIS Reporting
+- Data Analysis and Reporting
+
+### Enterprise Platforms
+- Oracle Utilities Customer Care and Billing (CC&B)
+
+Use:
+
+- Individual skill cards.
+- Relevant icons.
+- Subtle hover effects.
+- Organized categories.
+
+You may use visual proficiency indicators only if clearly identified as illustrative rather than verified skill ratings. Do not invent percentages or proficiency levels.
+
+## 9. PROJECT PORTFOLIO SECTION
+
+Heading: "Explore My Projects"
+
+Create a modern project gallery with interactive filtering buttons.
+
+### Category Filters
+
+- All
+- SQL
+- Power BI
+- Excel
+- Python
+- Tableau
+
+Filtering must work using vanilla JavaScript without reloading the page.
+
+Each project card must contain:
+
+1. Project title.
+2. Category badge.
+3. Project description.
+4. Key KPIs or insights.
+5. Project preview image.
+6. View on GitHub button.
+7. Live Preview / View Dashboard button.
+
+The preview button must open a large image modal or live dashboard embed where a valid preview exists.
+
+For screenshot previews, include:
+- Large image display.
+- Dark translucent modal backdrop.
+- Close button.
+- Click-outside-to-close.
+- Escape-key support.
+- Responsive image sizing.
+
+Do not fabricate screenshots, dashboard images, project metrics, or live URLs.
+
+### PROJECT 1: DOMINO'S SALES ANALYSIS – EXCEL
+
+Category:
+Excel | SQL | Sales Analytics | Dashboard
+
+Primary filter category: Excel.
+
+Project Description:
+
+This Domino's Sales Dashboard in Microsoft Excel analyzes annual pizza retail sales across 10 major Indian cities.
+
+It tracks overall financial revenue, order volume, product mix (category, size, and individual pizza varieties), regional demand, and temporal trends by month and day of the week.
+
+The dashboard is equipped with interactive slicers for Month, City, and Category to support dynamic drill-down analysis.
+
+Key Performance Indicators:
+
+- Total Revenue: ₹2,72,08,403.83
+- Total Orders: 30,020
+- Total Pizza Sold: 75,372
+- Average Order Value: ₹906.34
+
+Additional Insights:
+
+- Chicken vs Veg revenue contribution: 40% vs 60%.
+- Pizza size revenue contribution: 25% each.
+- Top pizza varieties by revenue:
+  - Indi Tandoori Paneer
+  - Veg Extravaganza
+  - Paneer Makhani
+- Revenue by City.
+- Monthly Revenue Trend.
+- Monthly Order Trend.
+- Revenue by Day of Week.
+
+Project Screenshot Page:
+https://ibb.co/VcVNHBnZ
+
+GitHub Repository:
+Not provided.
+
+Important implementation instructions:
+
+The screenshot URL is a sharing page. Do not use it directly as an img src. Resolve a direct image URL or use a local screenshot file if supplied.
+
+If the repository URL is unavailable, do not invent one. Show the GitHub button as unavailable until a valid repository URL is added.
+
+Display the provided KPIs in attractive dashboard-style mini cards.
+
+### PROJECT 2: HR ANALYSIS – PYTHON
+
+Category:
+Python | Data Analytics | EDA
+
+Primary filter category: Python.
+
+Project Description:
+
+An exploratory data analysis (EDA) and visualization dashboard built using Python.
+
+This project evaluates organizational turnover patterns, education backgrounds, marital status attrition rates, and role-based satisfaction scores to assist HR business partners in talent retention strategies.
+
+Key Insights:
+
+- Attrition by Department
+- High-Risk Roles
+- Marital Status & Turnover
+- Workforce Pipeline
+- Role Satisfaction
+
+GitHub Repository:
+https://github.com/Adityakaushik-mrt/Python-Repo/tree/main/HR%20Analysis
+
+Project Preview Image:
+https://raw.githubusercontent.com/Adityakaushik-mrt/Python-Repo/eb266a659321ddb04411eaa4f71ff966b150981f/HR%20Analysis/Analysis.PNG
+
+Buttons:
+
+1. View on GitHub
+2. View Project Preview
+
+The preview button must open the large image modal with a close button.
+
+Use the supplied image URL as the actual preview image.
+
+### PROJECT 3: AIRFLIGHT DATA ANALYSIS – SQL
+
+Category:
+SQL | Data Analytics
+
+Primary filter category: SQL.
+
+Project Description:
+
+The main objective of this project is to strengthen SQL analytical skills by solving practical business problems using SQL queries, including aggregation, joins, Common Table Expressions (CTEs), window functions, ranking, date-based analysis, and revenue calculations.
+
+Key Insights and Business Questions:
+
+1. Find and analyze flight fares.
+2. Calculate total bookings by seat class.
+3. Calculate revenue by flight.
+4. Identify passengers with more than three bookings.
+5. Find the most popular destination airport.
+6. Calculate overall cancellation rate.
+7. Identify top flights based on booking revenue.
+8. Rank flights based on revenue.
+9. Find passengers whose latest booking was cancelled.
+10. Calculate monthly booking revenue.
+11. Calculate month-over-month revenue.
+
+GitHub Repository:
+https://github.com/Adityakaushik-mrt/SQL-Project/tree/main/Airflight%20Data%20Analysis
+
+Screenshot / Live Dashboard:
+Not provided.
+
+Important:
+
+Do not generate a fake dashboard screenshot.
+
+Display an attractive SQL project illustration or a neutral project cover image only if necessary, clearly distinguishing it from an actual project preview.
+
+Keep the GitHub button active.
+
+The Live Preview button should display a clear "Preview not available" message until a valid preview URL is supplied.
+
+### PROJECT 4: BANK LOAN ANALYSIS DASHBOARD – POWER BI
+
+Category:
+Power BI | Business Intelligence | Financial Analytics
+
+Primary filter category: Power BI.
+
+Project Description:
+
+This report provides executive leadership and financial analysts with deep visibility into loan portfolios, helping distinguish between healthy assets and potential risks.
+
+Key Performance Indicators:
+
+Total Loan Applications: 38.6K
+
+MTD Applications: 4.31K
+
+MoM Applications: 6.91%
+
+Total Funded Amount: ₹435.8M
+
+MTD Funded Amount: ₹53.98M
+
+MoM Funded Amount: 13.04%
+
+Total Amount Received: ₹473.1M
+
+MTD Amount Received: ₹58.07M
+
+MoM Amount Received: 15.84%
+
+Average Interest Rate: 12.05%
+
+MTD Average Interest Rate: 12.36%
+
+MoM Average Interest Rate: 3.47%
+
+Average DTI Ratio: 13.33%
+
+MTD Average DTI Ratio: 13.67%
+
+MoM Average DTI Ratio: 2.73%
+
+GitHub Repository:
+https://github.com/Adityakaushik-mrt/Power-BI--Desktop/tree/main/Bank%20Loan%20Analysis
+
+Dashboard Screenshot:
+https://raw.githubusercontent.com/Adityakaushik-mrt/Power-BI--Desktop/86b6b158600783f7cf779476fa300ab920651cd3/Bank%20Loan%20Analysis/Dashboard.PNG
+
+Display the KPIs using attractive financial dashboard-style cards.
+
+Organize them into:
+- Loan Applications
+- Funded Amount
+- Amount Received
+- Average Interest Rate
+- Average DTI Ratio
+
+Display Total, MTD, and MoM metrics clearly.
+
+The dashboard preview button should open the supplied screenshot in a large image modal.
+
+### PROJECT CARD DESIGN
+
+All project cards must have:
+
+- Consistent dimensions.
+- Attractive thumbnail.
+- Category badges.
+- Project title.
+- Concise project description.
+- Important KPIs or insights.
+- Two distinct action buttons.
+
+Button 1: "View on GitHub"
+
+Open the actual repository in a new browser tab.
+
+Button 2: "Live Preview / View Dashboard"
+
+Open the screenshot modal or live dashboard where a valid URL exists.
+
+Never invent a live dashboard URL.
+
+For unavailable previews, provide a useful unavailable state rather than a broken link.
+
+## 10. MANUAL ADD NEW PROJECT FEATURE
+
+This is a mandatory interactive feature.
+
+Add a prominent button:
+
+"+ Add New Project"
+
+Place it near the Projects heading.
+
+When clicked, open a professional modal form.
+
+### Project Form Fields
+
+1. Project Title
+2. Category
+   - SQL
+   - Power BI
+   - Excel
+   - Python
+   - Tableau
+3. Project Description
+4. Preview Image URL
+5. GitHub Repository Link
+6. Live Demo / Dashboard Link
+
+Buttons:
+
+- Save Project
+- Cancel
+
+### Functional Requirements
+
+Use vanilla JavaScript.
+
+When a user submits the form:
+
+1. Validate required fields.
+2. Generate a unique project ID.
+3. Add the project to the project gallery immediately.
+4. Update the project category filters.
+5. Save the project in localStorage.
+6. Show a success notification.
+7. Close the modal.
+8. Update the project count.
+
+New projects must appear alongside the four original projects.
+
+### LocalStorage
+
+Use a clear storage key such as:
+
+adityaPortfolioProjects
+
+On website initialization:
+
+- Load the original default projects.
+- Read user-added projects from localStorage.
+- Merge them without duplicating IDs.
+- Render the complete project gallery.
+
+Allow the user to delete manually added projects with a confirmation dialog.
+
+Do not allow accidental deletion of the original default projects.
+
+### EXPORT UPDATED CODE / JSON FEATURE
+
+Add a button:
+
+"Export Updated Projects"
+
+This must download a valid JSON file containing all original and manually added projects.
+
+Suggested filename:
+
+aditya_portfolio_projects.json
+
+The exported JSON must include:
+- Project ID
+- Title
+- Category
+- Description
+- Preview image URL
+- GitHub URL
+- Live demo URL
+- KPI information where applicable
+
+Also provide a clear instruction panel explaining how to permanently publish newly added projects:
+
+1. Export the updated JSON.
+2. Download or open the website source files.
+3. Replace or update the original project data in the website source.
+4. Commit and push the updated files to GitHub.
+5. GitHub Pages will publish the updated website.
+
+IMPORTANT TECHNICAL LIMITATION:
+
+localStorage saves changes only in the visitor's current browser. It does not automatically modify GitHub repository files or update the hosted website for other visitors.
+
+Do not claim that adding a project through the modal automatically updates GitHub Pages.
+
+The Export Updated Projects function must provide a genuine downloadable JSON file.
+
+## 11. EDUCATION SECTION
+
+Heading: "Education"
+
+Create a dedicated professional education card or timeline.
+
+Degree:
+Bachelor of Technology (B.Tech)
+
+Branch:
+Electronics and Communication Engineering
+
+University:
+Dr. A.P.J. Abdul Kalam Technical University (AKTU)
+
+Graduation Year:
+2014
+
+Display:
+- Graduation cap icon.
+- Degree.
+- Branch.
+- University.
+- Graduation year.
+
+Do not add unverified grades or percentages.
+
+## 12. CERTIFICATIONS SECTION
+
+Heading: "Certifications & Professional Learning"
+
+Create eight individual certification cards.
+
+1. Oracle Utilities Customer Care and Billing 2 – Certified Implementation Specialist
+2. SQL Certification
+3. Python Certification
+4. Power Query Certification
+5. Advanced Excel Certification
+6. AI in Data Analysis Certification
+7. Tableau Certification
+8. Power BI Certification
+
+Use attractive icons and consistent cards.
+
+Organize certificates into an attractive grid.
+
+Do not invent certificate numbers, issue dates, issuing organizations, or verification URLs.
+
+## 13. CONTACT SECTION
+
+Heading: "Let's Connect"
+
+Introduction:
+
+"I'm open to Data Analyst, Business Intelligence, MIS Analyst, and analytics-related opportunities. Feel free to connect with me."
+
+### Contact Details
+
+Name:
+Aditya Sharma
+
+Gmail:
+adityakaushikmrt9560@gmail.com
+
+Phone:
+9560119194
+
+LinkedIn:
+https://www.linkedin.com/in/adityakaushik-mrt/
+
+GitHub:
+https://github.com/Adityakaushik-mrt
+
+Instagram:
+https://www.instagram.com/adikaushik9412
+
+### Clickable Contact Links
+
+Gmail:
+mailto:adityakaushikmrt9560@gmail.com
+
+Phone:
+tel:+919560119194
+
+LinkedIn:
+https://www.linkedin.com/in/adityakaushik-mrt/
+
+GitHub:
+https://github.com/Adityakaushik-mrt
+
+Instagram:
+https://www.instagram.com/adikaushik9412
+
+Use professional social media icons.
+
+All external links must open in a new tab where appropriate, with safe rel attributes.
+
+### CONTACT FORM
+
+Create a modern and professional Contact Me form.
+
+Form fields:
+
+1. Full Name
+2. Email Address
+3. Phone Number / Subject
+4. Message
+
+Include:
+- Required field validation.
+- Email format validation.
+- Submit button.
+- Loading state.
+- Success message.
+- Error message.
+- Spam protection using a honeypot field.
+
+### EMAIL DELIVERY INTEGRATION
+
+Use FormSubmit as the preferred integration.
+
+Endpoint:
+
+https://formsubmit.co/ajax/adityakaushikmrt9560@gmail.com
+
+Implement a working asynchronous form submission using fetch().
+
+Requirements:
+
+1. Capture all visitor form details.
+2. Send the details to the specified Gmail through FormSubmit.
+3. Display a loading indicator while submitting.
+4. Display an on-screen success message after successful submission.
+5. Display an error message if submission fails.
+6. Prevent accidental repeated submissions.
+7. Reset the form after successful submission.
+
+Important:
+
+FormSubmit may require an initial email verification/activation step before delivery starts.
+
+Clearly explain this activation requirement.
+
+Do not display a fake success message if email delivery fails.
+
+Do not store visitor contact information in localStorage.
+
+Do not claim that the form is operational until the actual email service activation and a successful test submission have been completed.
+
+## 14. DOWNLOAD RESUME FEATURE
+
+Resume Filename:
+
+Aditya_Sharma.pdf
+
+The actual resume is supplied as an attachment.
+
+Use a relative path:
+
+./Aditya_Sharma.pdf
+
+Create a prominent Download Resume button in:
+
+- Hero Section.
+- Navigation or header.
+- Footer, if appropriate.
+
+Use the HTML download attribute.
+
+Ensure the resume PDF is placed in the same project folder as index.html.
+
+Provide a clear instruction explaining that the PDF must be uploaded to the GitHub repository for GitHub Pages hosting.
+
+## 15. FOOTER
+
+Create a professional footer containing:
+
+- Aditya Sharma.
+- Data Analyst | Business Intelligence Analyst | MIS Analyst.
+- Quick navigation links.
+- Social media links.
+- Copyright notice.
+
+Use JavaScript to display the current year dynamically.
+
+Example:
+
+© 2026 Aditya Sharma. All Rights Reserved.
+
+## 16. RESPONSIVE DESIGN
+
+The website must work perfectly on:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Android smartphones.
+- iPhones.
+
+Use CSS media queries.
+
+Desktop:
+- Multi-column project grid.
+- Balanced hero layout.
+- Professional timeline.
+
+Tablet:
+- Two-column project cards where appropriate.
+- Responsive navigation.
+
+Mobile:
+- Single-column layout.
+- Stacked hero content.
+- Responsive image sizing.
+- Full-width or appropriately sized buttons.
+- Collapsible navigation.
+- Touch-friendly modal controls.
+- No horizontal overflow.
+
+Test at widths of approximately:
+- 375px
+- 425px
+- 768px
+- 1024px
+- 1440px
+
+## 17. INTERACTIVE FUNCTIONALITY
+
+Implement the following features with vanilla JavaScript:
+
+- Smooth scrolling.
+- Active navigation highlighting.
+- Mobile hamburger menu.
+- Project category filtering.
+- Project preview modal.
+- Image modal close functionality.
+- Add New Project modal.
+- Form validation.
+- LocalStorage project persistence.
+- Project deletion confirmation.
+- JSON export.
+- Contact form submission.
+- Success/error notifications.
+- Dynamic copyright year.
+
+All buttons and interactive elements must work.
+
+Do not create decorative buttons that have no actual functionality.
+
+## 18. SEO AND ACCESSIBILITY
+
+Implement:
+
+- Meaningful page title.
+- Meta description.
+- Relevant meta keywords.
+- Open Graph metadata.
+- Favicon.
+- Semantic HTML5.
+- Accessible form labels.
+- Appropriate image alt text.
+- Keyboard-accessible navigation.
+- Visible focus indicators.
+- Proper heading hierarchy.
+- Descriptive link text.
+
+Suggested page title:
+
+Aditya Sharma | Data Analyst & Business Intelligence Analyst Portfolio
+
+Suggested meta description:
+
+Explore Aditya Sharma's Data Analyst portfolio featuring SQL, Python, Power BI, Excel, Tableau, Oracle CC&B, and interactive analytics projects.
+
+## 19. GITHUB PAGES COMPATIBILITY
+
+The final project must work as a static website.
+
+Do not require:
+- Node.js.
+- npm.
+- Backend servers.
+- Database servers.
+- Paid hosting.
+- Build tools.
+- Framework compilation.
+
+All project files must use relative paths wherever possible.
+
+Use GitHub-compatible static assets.
+
+### Recommended Folder Structure
+
+aditya-data-analyst-portfolio/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── assets/
+│   ├── images/
+│   │   ├── profile.jpg
+│   │   ├── dominos-dashboard.png
+│   │   ├── hr-analysis.png
+│   │   └── bank-loan-dashboard.png
+│   │
+│   └── icons/
+│
+├── Aditya_Sharma.pdf
+│
+└── README.md
+
+The Airflight project does not currently have a screenshot. Do not create a misleading dashboard preview for it.
+
+## 20. CODE QUALITY AND DEVELOPMENT STANDARDS
+
+Write clean, modular, readable code.
+
+HTML:
+- Semantic structure.
+- Clear sections.
+- Accessible controls.
+
+CSS:
+- Reusable CSS variables.
+- Responsive layouts.
+- Consistent spacing.
+- Organized component styles.
+
+JavaScript:
+- Modular functions.
+- Event delegation where appropriate.
+- Safe DOM manipulation.
+- Form validation.
+- Error handling.
+- LocalStorage management.
+- JSON export.
+
+Security:
+- Do not use eval().
+- Avoid inserting untrusted user content with innerHTML.
+- Use textContent and safe DOM creation for user-generated project data.
+- Validate external URLs.
+- Use safe external link attributes.
+
+Performance:
+- Optimize images.
+- Lazy-load below-the-fold images.
+- Minimize unnecessary scripts.
+- Avoid heavy dependencies.
+- Ensure smooth interaction.
+
+## 21. FINAL DELIVERABLES
+
+Generate the COMPLETE website source code.
+
+Provide these files:
+
+1. index.html
+2. style.css
+3. script.js
+4. README.md
+5. Aditya_Sharma.pdf (include the supplied resume in the project package)
+6. Required local image assets, where available.
+
+Do not provide incomplete snippets.
+
+Do not write statements such as "add your code here" or "implement this later" for essential features.
+
+The code must be fully functional.
+
+If a service requires external activation, clearly explain the required activation rather than pretending it is already connected.
+
+### Final Testing Checklist
+
+Before delivering the website, verify:
+
+- Hero profile image displays correctly.
+- Hero image is 280px–340px on desktop.
+- No dashboard mockup appears beside the hero profile photo.
+- Navigation works.
+- Experience timeline displays all four experiences.
+- All eight certifications appear.
+- Technical skills are displayed.
+- All four projects are included.
+- All six category filters work.
+- GitHub buttons open the correct repositories.
+- Screenshot previews open in a modal.
+- Missing previews are handled properly.
+- Add New Project modal works.
+- New projects persist through localStorage.
+- Delete project functionality works.
+- Export JSON generates a valid downloadable file.
+- Contact form validates input.
+- Contact form uses the actual FormSubmit endpoint.
+- Resume download works with the supplied PDF.
+- Website works on mobile and desktop.
+- No console errors.
+- GitHub Pages deployment works.
+
+## 22. FINAL INSTRUCTION
+
+Create a premium, visually impressive, professional Data Analyst portfolio website that presents Aditya Sharma as an experienced analytics professional.
+
+Prioritize professional presentation, usability, clean code, real project information, functional interactive features, and GitHub Pages compatibility.
+
+The finished website should be suitable for:
+
+- Data Analyst job applications.
+- Business Intelligence Analyst applications.
+- MIS Analyst opportunities.
+- Freelancing.
+- Professional networking.
+- Showcasing real-world analytics projects.
+
+Make the website polished enough to serve as a professional portfolio for recruiters, hiring managers, and potential freelance clients.
+
+Start by creating the complete website files, then provide clear instructions for testing and publishing the website on GitHub Pages.
