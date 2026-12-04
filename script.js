@@ -2,8 +2,6 @@ import {
   STORAGE_KEY,
   FILTER_CATEGORIES,
   DEFAULT_PROJECTS,
-  WEB3FORMS_ENDPOINT,
-  WEB3FORMS_ACCESS_KEY,
   FORMSUBMIT_ENDPOINT,
   mergeProjects,
   filterProjects,
@@ -962,92 +960,48 @@ function initContactForm() {
     if (labelSpan) labelSpan.textContent = 'Sending Message...';
 
     try {
-      const accessKey =
-        form.querySelector('input[name="access_key"]')?.value?.trim() ||
-        WEB3FORMS_ACCESS_KEY;
-
-      // Primary submission via Web3Forms API
       let delivered = false;
       let activationRequired = false;
       let errorMessage = '';
 
-      if (accessKey) {
-        try {
-          const web3Response = await fetch(WEB3FORMS_ENDPOINT, {
-            method: 'POST',
-            headers: {
-              'Content-Type': 'application/json',
-              Accept: 'application/json',
-            },
-            body: JSON.stringify({
-              access_key: accessKey,
-              subject: `Portfolio Inquiry: ${result.cleaned.phoneOrSubject}`,
-              from_name: 'Aditya Sharma Portfolio',
-              name: result.cleaned.fullName,
-              email: result.cleaned.email,
-              phone_or_subject: result.cleaned.phoneOrSubject,
-              message: result.cleaned.message,
-              botcheck: '',
-            }),
-          });
+      // Static-site contact delivery uses FormSubmit only.
+      const fsResponse = await fetch(FORMSUBMIT_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name: result.cleaned.fullName,
+          email: result.cleaned.email,
+          _subject: `Portfolio Inquiry: ${result.cleaned.phoneOrSubject}`,
+          phone_or_subject: result.cleaned.phoneOrSubject,
+          message: result.cleaned.message,
+          _captcha: 'false',
+          _template: 'table',
+        }),
+      });
 
-          let web3Payload = null;
-          try {
-            web3Payload = await web3Response.json();
-          } catch {
-            web3Payload = null;
-          }
-
-          if (web3Response.ok && web3Payload && web3Payload.success === true) {
-            delivered = true;
-          } else if (web3Payload && typeof web3Payload.message === 'string') {
-            errorMessage = web3Payload.message;
-          }
-        } catch {
-          errorMessage = 'Web3Forms network error.';
-        }
+      let fsPayload = null;
+      try {
+        fsPayload = await fsResponse.json();
+      } catch {
+        fsPayload = null;
       }
 
-      // Fallback submission via FormSubmit if Web3Forms did not succeed
-      if (!delivered) {
-        const fsResponse = await fetch(FORMSUBMIT_ENDPOINT, {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            Accept: 'application/json',
-          },
-          body: JSON.stringify({
-            name: result.cleaned.fullName,
-            email: result.cleaned.email,
-            _subject: `Portfolio Inquiry: ${result.cleaned.phoneOrSubject}`,
-            phone_or_subject: result.cleaned.phoneOrSubject,
-            message: result.cleaned.message,
-            _captcha: 'false',
-            _template: 'table',
-          }),
-        });
+      const fsSucceeded =
+        fsResponse.ok &&
+        fsPayload &&
+        (fsPayload.success === 'true' || fsPayload.success === true);
+      const fsMsg =
+        fsPayload && typeof fsPayload.message === 'string' ? fsPayload.message : '';
 
-        let fsPayload = null;
-        try {
-          fsPayload = await fsResponse.json();
-        } catch {
-          fsPayload = null;
-        }
-
-        const fsSucceeded =
-          fsResponse.ok &&
-          fsPayload &&
-          (fsPayload.success === 'true' || fsPayload.success === true);
-        const fsMsg =
-          fsPayload && typeof fsPayload.message === 'string' ? fsPayload.message : '';
-
-        if (fsSucceeded) {
-          delivered = true;
-        } else if (/activat/i.test(fsMsg)) {
-          activationRequired = true;
-        } else if (fsMsg) {
-          errorMessage = fsMsg;
-        }
+      if (fsSucceeded) {
+        delivered = true;
+      } else if (/activat/i.test(fsMsg)) {
+        activationRequired = true;
+      } else if (fsMsg) {
+        errorMessage = fsMsg;
       }
 
       if (delivered) {

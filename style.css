@@ -2003,3 +2003,122 @@ textarea {
     animation-duration: 0.01ms !important;
   }
 }
+
+
+/* ==========================================================================
+   Portfolio refinement — Step 3
+   Preserve the existing visual identity while improving hierarchy,
+   readability, focus states, and small-screen card layouts.
+   ========================================================================== */
+:root {
+  --shadow-card: 0 5px 18px rgba(15, 23, 42, 0.055);
+  --shadow-card-hover: 0 12px 28px rgba(15, 23, 42, 0.10);
+}
+
+:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.55);
+  outline-offset: 3px;
+}
+
+.section-header {
+  max-width: 760px;
+}
+
+.section-subtitle {
+  max-width: 68ch;
+  line-height: 1.7;
+}
+
+.about-prose p {
+  line-height: 1.78;
+}
+
+.timeline-card,
+.project-card,
+.skill-card,
+.cert-card,
+.contact-details-card,
+.contact-form-card {
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.cert-card {
+  min-height: 190px;
+}
+
+.cert-title {
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.project-description {
+  line-height: 1.72;
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .certifications-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .timeline-card,
+  .project-body,
+  .contact-details-card,
+  .contact-form-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  .certifications-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cert-card {
+    min-height: 0;
+  }
+
+  .timeline-item {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .timeline-marker {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+  }
+
+  .experience-timeline::before {
+    left: 17px;
+  }
+
+  .timeline-duration {
+    white-space: normal;
+  }
+
+  .project-actions .btn {
+    flex-basis: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-card,
+  .project-card,
+  .skill-card,
+  .cert-card {
+    transition: none;
+  }
+
+  .project-card:hover,
+  .skill-card:hover,
+  .cert-card:hover {
+    transform: none;
+  }
+}
