@@ -17,10 +17,6 @@ export const FORM_CATEGORIES = [
   'Tableau',
 ];
 
-export const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
-
-export const WEB3FORMS_ACCESS_KEY = '7087e9c4-0e08-444a-9642-971b965c6bbd';
-
 export const FORMSUBMIT_ENDPOINT =
   'https://formsubmit.co/ajax/adityakaushikmrt9560@gmail.com';
 
