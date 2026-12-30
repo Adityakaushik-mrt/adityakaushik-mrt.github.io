@@ -1,0 +1,239 @@
+{
+  "site": {
+    "title": "Aditya Sharma | Data Analyst & Business Intelligence Portfolio",
+    "brand_name": "Aditya Sharma",
+    "copyright_year": "2026"
+  },
+  "profile": {
+    "name": "Aditya Sharma",
+    "greeting": "Hello, I'm",
+    "primary_title": "Data Analyst & Business Intelligence Analyst",
+    "roles": [
+      "Data Analyst",
+      "Business Intelligence Analyst",
+      "MIS Analyst"
+    ],
+    "experience_label": "7+ Years",
+    "location": "Meerut, Uttar Pradesh, India",
+    "tagline": "Transforming Data into Meaningful Business Insights.",
+    "short_intro": "Oracle CC&B and analytics professional with 7+ years of experience turning complex operational and business data into clear dashboards, SQL analyses, and actionable MIS reports.",
+    "profile_image": "assets/images/profile.jpg",
+    "profile_image_alt": "Professional portrait of Aditya Sharma, Data Analyst and Business Intelligence Analyst",
+    "resume_path": "assets/resume/Aditya_Sharma.pdf",
+    "resume_filename": "Aditya_Sharma.pdf",
+    "availability_note": "Open to Data Analyst, BI & MIS Analyst roles"
+  },
+  "contact": {
+    "email": "adityakaushikmrt9560@gmail.com",
+    "phone_display": "+91 9560119194",
+    "phone_href": "+919560119194",
+    "location": "Meerut, Uttar Pradesh, India",
+    "linkedin": "https://www.linkedin.com/in/adityakaushik-mrt/",
+    "github": "https://github.com/Adityakaushik-mrt",
+    "instagram": "https://www.instagram.com/adikaushik9412",
+    "form": {
+      "provider": "formsubmit",
+      "endpoint": "https://formsubmit.co/ajax/adityakaushikmrt9560@gmail.com",
+      "fallback_formspree_endpoint": "",
+      "web3forms_endpoint": "https://api.web3forms.com/submit",
+      "web3forms_access_key": "",
+      "status_note": "Messages are sent through FormSubmit/Web3Forms once activated for your live domain. No private credentials are stored in frontend code."
+    }
+  },
+  "overview_cards": [
+    {
+      "id": "exp",
+      "metric": "7+ Years",
+      "label": "Professional Experience",
+      "detail": "Application support, analytical reporting, and enterprise utility operations.",
+      "accent": "blue",
+      "chart": [28, 38, 46, 54, 68, 76, 88]
+    },
+    {
+      "id": "analytics",
+      "metric": "SQL · Python",
+      "label": "Data Analytics Expertise",
+      "detail": "Data cleaning, exploratory data analysis, MySQL queries, and problem solving.",
+      "accent": "purple",
+      "chart": [42, 55, 50, 68, 72, 80, 86]
+    },
+    {
+      "id": "bi",
+      "metric": "Power BI · Tableau",
+      "label": "Business Intelligence Skills",
+      "detail": "Interactive dashboards, Advanced Excel, Power Query, and MIS reporting.",
+      "accent": "navy",
+      "chart": [35, 48, 60, 62, 74, 82, 90]
+    },
+    {
+      "id": "portfolio",
+      "metric": "Dynamic",
+      "label": "Project Portfolio",
+      "detail": "Verified analytics projects loaded dynamically from data/projects.json.",
+      "accent": "lavender",
+      "chart": [25, 35, 50, 58, 66, 78, 84]
+    }
+  ],
+  "about": {
+    "summary": "Oracle CC&B professional with 7+ years of experience in support, data analysis, and the utility domain, most recently working on the Oracle CC&B platform covering billing, meter management, field activities, and rates. Skilled in SQL, MySQL, Python, Power BI, Tableau, Advanced Excel, and Power Query for data analysis, business intelligence, and process optimization, with proven strengths in requirements gathering, functional testing, and documentation.",
+    "extended": "Certified in SQL, Python, Power Query, Advanced Excel, AI in Data Analysis, Tableau, Power BI, and Oracle CC&B 2 Implementation. Seeking Data Analyst and Business Intelligence opportunities in IT and software services, with a long-term career goal of becoming a Data Scientist.",
+    "highlights": [
+      {
+        "title": "Oracle Utilities CC&B Domain",
+        "description": "Hands-on experience across utility billing, meter management, field activities, and rates."
+      },
+      {
+        "title": "Data Analytics & Reporting",
+        "description": "End-to-end analysis using SQL, MySQL, Python, Power BI, Tableau, Advanced Excel, and Power Query."
+      },
+      {
+        "title": "Process & Documentation",
+        "description": "Proven strengths in requirements gathering, functional testing, and operational documentation."
+      },
+      {
+        "title": "Career Direction",
+        "description": "Multi-certified analytics professional progressing steadily toward Data Science."
+      }
+    ]
+  },
+  "skills": [
+    {
+      "category": "Data Analysis",
+      "description": "Querying, cleaning, transforming, and exploring structured datasets to answer business questions.",
+      "items": [
+        "SQL",
+        "MySQL",
+        "Python",
+        "Data Cleaning",
+        "EDA",
+        "Data Transformation"
+      ]
+    },
+    {
+      "category": "Business Intelligence",
+      "description": "Designing clear visual stories and interactive reporting layers for stakeholders.",
+      "items": [
+        "Power BI",
+        "Tableau",
+        "Dashboard Development",
+        "Data Visualization",
+        "Business Intelligence"
+      ]
+    },
+    {
+      "category": "Microsoft Excel",
+      "description": "Automated reporting workbooks, transformation pipelines, and structured MIS tracking.",
+      "items": [
+        "Advanced Excel",
+        "Power Query",
+        "MIS Reporting",
+        "Data Analysis and Reporting"
+      ]
+    },
+    {
+      "category": "Enterprise Platforms",
+      "description": "Production utility operations and customer care platform expertise.",
+      "items": [
+        "Oracle Utilities CC&B",
+        "Billing & Rates",
+        "Meter Management",
+        "Field Activities"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Freelancing",
+      "role": "Freelance Work",
+      "dates": "October 2022 – Present",
+      "responsibilities": []
+    },
+    {
+      "company": "Quess Corp Pvt. Ltd.",
+      "role": "Analyst",
+      "dates": "November 2021 – October 2022",
+      "responsibilities": []
+    },
+    {
+      "company": "HCL Comnet Pvt. Ltd.",
+      "role": "Executive",
+      "dates": "January 2016 – November 2021",
+      "responsibilities": []
+    },
+    {
+      "company": "RT Network Solution Pvt. Ltd.",
+      "role": "Application Support Executive",
+      "dates": "September 2014 – January 2016",
+      "responsibilities": []
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Technology (B.Tech)",
+      "field": "Electronics and Communication Engineering",
+      "institution": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+      "year": "Graduated 2014"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Oracle Utilities Customer Care and Billing 2 – Certified Implementation Specialist",
+      "area": "Enterprise Platform"
+    },
+    {
+      "title": "SQL Certification",
+      "area": "Data Analysis"
+    },
+    {
+      "title": "Python Certification",
+      "area": "Programming & EDA"
+    },
+    {
+      "title": "Power Query Certification",
+      "area": "Data Transformation"
+    },
+    {
+      "title": "Advanced Excel Certification",
+      "area": "MIS & Spreadsheets"
+    },
+    {
+      "title": "AI in Data Analysis Certification",
+      "area": "Modern Analytics"
+    },
+    {
+      "title": "Tableau Certification",
+      "area": "Business Intelligence"
+    },
+    {
+      "title": "Power BI Certification",
+      "area": "Business Intelligence"
+    }
+  ],
+  "github_repos": [
+    {
+      "name": "Power-BI--Desktop",
+      "label": "Power BI Dashboards",
+      "url": "https://github.com/Adityakaushik-mrt/Power-BI--Desktop"
+    },
+    {
+      "name": "Python-Repo",
+      "label": "Python & EDA Projects",
+      "url": "https://github.com/Adityakaushik-mrt/Python-Repo"
+    },
+    {
+      "name": "SQL-Project",
+      "label": "SQL Business Analysis",
+      "url": "https://github.com/Adityakaushik-mrt/SQL-Project"
+    },
+    {
+      "name": "CodeAlpha_Intern",
+      "label": "CodeAlpha Internship",
+      "url": "https://github.com/Adityakaushik-mrt/CodeAlpha_Intern"
+    },
+    {
+      "name": "Yuva_Intern",
+      "label": "Yuva Internship",
+      "url": "https://github.com/Adityakaushik-mrt/Yuva_Intern"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+[
+  {
+    "id": "project-001",
+    "title": "Domino's Sales Analysis – Excel",
+    "category": "Excel",
+    "categories": ["Excel", "SQL", "Data Analytics"],
+    "description": "This Domino's Sales Dashboard in Microsoft Excel analyzes annual pizza retail sales across 10 major Indian cities. It tracks overall financial revenue, order volume, product mix (category, size, and individual pizza varieties), regional demand, and temporal trends by month and day of the week. Equipped with interactive slicers for Month, City, and Category to support dynamic drill-down analysis.",
+    "image": "assets/images/project-images/dominos-dashboard.jpg",
+    "image_alt": "Domino's Sales Dashboard built in Microsoft Excel showing revenue trends, order trends, pizza category split, and regional performance",
+    "technologies": ["Advanced Excel", "SQL", "Pivot Tables", "Slicers"],
+    "github_url": "",
+    "demo_url": "",
+    "featured": true,
+    "published": true,
+    "metrics": [
+      { "label": "Total Revenue", "value": "₹2,72,08,403.83" },
+      { "label": "Total Orders", "value": "30,020" },
+      { "label": "Total Pizza Sold", "value": "75,372" },
+      { "label": "Average Order Value", "value": "₹906.34" }
+    ],
+    "highlights": [
+      "Chicken vs Veg revenue contribution: 40% vs 60%",
+      "Pizza size revenue contribution: 25% each",
+      "Top pizza varieties: Indi Tandoori Paneer, Veg Extravaganza, Paneer Makhani",
+      "Revenue by City, Monthly Revenue & Order Trends, and Revenue by Day of Week"
+    ]
+  },
+  {
+    "id": "project-002",
+    "title": "Bank Loan Analysis Dashboard – Power BI",
+    "category": "Power BI",
+    "categories": ["Power BI", "Data Analytics"],
+    "description": "This report provides executive leadership and financial analysts with deep visibility into loan portfolios, helping distinguish between healthy assets and potential risks.",
+    "image": "assets/images/project-images/bank-loan-dashboard.png",
+    "image_alt": "Bank Loan Analysis Power BI Summary Dashboard displaying loan applications, funded amount, amount received, interest rate, DTI ratio, good vs bad loans, and loan status grid",
+    "technologies": ["Power BI", "DAX", "Financial Analytics", "Data Modeling"],
+    "github_url": "https://github.com/Adityakaushik-mrt/Power-BI--Desktop/tree/main/Bank%20Loan%20Analysis",
+    "demo_url": "",
+    "featured": true,
+    "published": true,
+    "metrics": [
+      { "label": "Loan Applications", "value": "38.6K" },
+      { "label": "Funded Amount", "value": "₹435.8M" },
+      { "label": "Amount Received", "value": "₹473.1M" },
+      { "label": "Avg Interest Rate", "value": "12.05%" }
+    ],
+    "highlights": [
+      "Good Loan Issued vs Bad Loan Issued segmentation with donut charts",
+      "Average DTI Ratio tracked at 13.33% with MTD (13.67%) and MOM (2.73%)",
+      "Loan Status Grid breaking down Charged Off, Current, and Fully Paid portfolios",
+      "Interactive slicers for Good vs Bad Loan, Grade, and State"
+    ]
+  },
+  {
+    "id": "project-003",
+    "title": "HR Analysis – Python",
+    "category": "Python",
+    "categories": ["Python", "Data Analytics"],
+    "description": "An exploratory data analysis (EDA) and visualization dashboard built using Python. This project evaluates organizational turnover patterns, education backgrounds, marital status attrition rates, and role-based satisfaction scores to assist HR business partners in talent retention strategies.",
+    "image": "assets/images/project-images/hr-analysis.png",
+    "image_alt": "HR Analysis Python exploratory data analysis charts displaying attrition by department, gender age group, job role, education field, marital status, and job satisfaction heatmap",
+    "technologies": ["Python", "EDA", "Data Visualization", "Jupyter Notebook"],
+    "github_url": "https://github.com/Adityakaushik-mrt/Python-Repo/tree/main/HR%20Analysis",
+    "demo_url": "",
+    "featured": true,
+    "published": true,
+    "metrics": [],
+    "highlights": [
+      "Attrition by Department",
+      "High-Risk Roles",
+      "Marital Status & Turnover",
+      "Workforce Pipeline",
+      "Role Satisfaction"
+    ]
+  },
+  {
+    "id": "project-004",
+    "title": "Airflight Data Analysis – SQL",
+    "category": "SQL",
+    "categories": ["SQL", "Data Analytics"],
+    "description": "The main objective of this project is to strengthen SQL analytical skills by solving practical business problems using SQL queries, including aggregation, joins, Common Table Expressions (CTEs), window functions, ranking, date-based analysis, and revenue calculations.",
+    "image": "",
+    "image_alt": "SQL analytical query overview for Airflight Data Analysis",
+    "technologies": ["SQL", "CTEs", "Window Functions", "Joins"],
+    "github_url": "https://github.com/Adityakaushik-mrt/SQL-Project/tree/main/Airflight%20Data%20Analysis",
+    "demo_url": "",
+    "featured": true,
+    "published": true,
+    "metrics": [],
+    "highlights": [
+      "Find and analyze flight fares and total bookings by seat class",
+      "Calculate revenue by flight and identify top revenue-generating flights",
+      "Identify passengers with more than three bookings and latest cancellations",
+      "Calculate overall cancellation rate and most popular destination airport",
+      "Rank flights by revenue and analyze monthly and month-over-month revenue"
+    ]
+  },
+  {
+    "id": "project-005",
+    "title": "Instamart Sales Analysis Dashboard – Power BI",
+    "category": "Power BI",
+    "categories": ["Power BI", "Data Analytics"],
+    "description": "An interactive Instamart Sales Analysis Dashboard developed using Microsoft Power BI to analyze sales performance, orders, customer ratings, product categories, city types, shop types, and business trends.",
+    "image": "assets/images/project-images/instamart-dashboard.jpg",
+    "image_alt": "Instamart Sales Analysis Dashboard built in Microsoft Power BI",
+    "technologies": ["Power BI", "Excel", "Data Modeling", "Visualization"],
+    "github_url": "https://github.com/Adityakaushik-mrt/Power-BI--Desktop/tree/main/Instamart-Sales-Dashboard",
+    "demo_url": "",
+    "featured": false,
+    "published": true,
+    "metrics": [],
+    "highlights": [
+      "Overall sales performance, total orders, average sales, and customer ratings",
+      "Sales and order distribution by city type and shop type",
+      "Sales breakdown by product category and shop opening-year trends"
+    ]
+  },
+  {
+    "id": "project-006",
+    "title": "Car Insurance Risk & Claim Analysis – Power BI",
+    "category": "Power BI",
+    "categories": ["Power BI", "Data Analytics"],
+    "description": "An interactive Car Insurance Risk and Claim Analysis Dashboard developed using Microsoft Power BI, providing a comprehensive view of insurance policies, claim amounts, customer demographics, vehicle information, and risk-related patterns.",
+    "image": "assets/images/project-images/car-insurance-powerbi.png",
+    "image_alt": "Car Insurance Risk and Claim Analysis Dashboard built in Microsoft Power BI",
+    "technologies": ["Power BI", "Risk Analytics", "DAX", "BI Reporting"],
+    "github_url": "https://github.com/Adityakaushik-mrt/Power-BI--Desktop/tree/main/Insurance%20Risk%20%26%20Claim%20Analysis",
+    "demo_url": "",
+    "featured": false,
+    "published": true,
+    "metrics": [],
+    "highlights": [
+      "Policy counts, claim amounts, and claim frequency analysis",
+      "Customer demographics, age groups, education, and marital status",
+      "Car usage, car makes, coverage zones, and kids driving behavior"
+    ]
+  },
+  {
+    "id": "project-007",
+    "title": "Car Insurance Risk & Claim Analysis – Python",
+    "category": "Python",
+    "categories": ["Python", "Data Analytics"],
+    "description": "An interactive Car Insurance Risk & Claim Analysis Dashboard developed using Python, analyzing insurance policy distribution, claim amounts, claim frequency, car usage, car makes, coverage zones, age groups, and car year trends with filters for Gender and Measure.",
+    "image": "assets/images/project-images/car-insurance-python.png",
+    "image_alt": "Car Insurance Risk and Claim Analysis Dashboard built using Python",
+    "technologies": ["Python", "Jupyter Notebook", "EDA", "Visualization"],
+    "github_url": "https://github.com/Adityakaushik-mrt/Python-Repo/tree/main/Car-Insurance-Analysis",
+    "demo_url": "",
+    "featured": false,
+    "published": true,
+    "metrics": [],
+    "highlights": [
+      "Interactive filtering for Gender and Measure metrics",
+      "Policy distribution, claim frequency, and vehicle year trends",
+      "Coverage zone, education, marital status, and kids driving patterns"
+    ]
+  },
+  {
+    "id": "project-008",
+    "title": "Ecommerce SQL Analysis",
+    "category": "SQL",
+    "categories": ["SQL", "Data Analytics"],
+    "description": "Demonstrates the design and analysis of a relational database for an ecommerce database management system using SQL, focusing on extracting sales performance, customer behavior, and inventory trends.",
+    "image": "",
+    "image_alt": "Relational database schema and SQL queries for Ecommerce Analysis",
+    "technologies": ["SQL", "PostgreSQL", "CTEs", "Window Functions"],
+    "github_url": "https://github.com/Adityakaushik-mrt/SQL-Project/tree/main/Ecommerce",
+    "demo_url": "",
+    "featured": false,
+    "published": true,
+    "metrics": [],
+    "highlights": [
+      "Structured relational schema across products, customers, orders, and order_items",
+      "Total revenue generated by customers and sales performance insights",
+      "Analysis using joins, aggregations, subqueries, CTEs, and window functions"
+    ]
+  },
+  {
+    "id": "project-009",
+    "title": "SQL Analytics – Business Analysis",
+    "category": "SQL",
+    "categories": ["SQL", "Data Analytics"],
+    "description": "Analyzes retail transaction data using SQL across four interconnected tables (customers, orders, order_items, and products) to extract high-value customer behavior, product and category revenues, geographical sales distributions, and order fulfillment health.",
+    "image": "",
+    "image_alt": "SQL Business Analysis overview covering retail transactions",
+    "technologies": ["SQL", "Data Analysis", "Relational Modeling"],
+    "github_url": "https://github.com/Adityakaushik-mrt/SQL-Project/tree/main/SQL-Business_Analysis",
+    "demo_url": "",
+    "featured": false,
+    "published": true,
+    "metrics": [],
+    "highlights": [
+      "Four-table retail transaction model: customers, orders, order_items, and products",
+      "High-value customer behavior and geographical sales distribution",
+      "Product and category revenue tracking plus order fulfillment health"
+    ]
+  },
+  {
+    "id": "tableau-draft-001",
+    "title": "",
+    "category": "Tableau",
+    "categories": ["Tableau"],
+    "description": "",
+    "image": "",
+    "image_alt": "",
+    "technologies": ["Tableau"],
+    "github_url": "",
+    "demo_url": "",
+    "featured": false,
+    "published": false,
+    "status": "draft",
+    "draft_note": "Unpublished Tableau project draft prepared for future addition. Enter your actual Tableau project title, description, screenshot path, and links, then set published to true."
+  }
+]

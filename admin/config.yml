@@ -1,0 +1,60 @@
+# Decap CMS Configuration Template (Requires OAuth proxy before activation)
+# See admin/README.md for setup instructions.
+
+backend:
+  name: github
+  repo: Adityakaushik-mrt/YOUR_PORTFOLIO_REPO
+  branch: main
+  # Replace with your deployed OAuth proxy URL (Cloudflare Worker / Netlify / Vercel)
+  base_url: https://YOUR-OAUTH-PROXY.example.com
+
+media_folder: "assets/images/project-images"
+public_folder: "assets/images/project-images"
+
+collections:
+  - name: "site_settings"
+    label: "Site Configuration"
+    files:
+      - name: "site_config"
+        label: "Profile, Resume, Skills & Experience"
+        file: "data/site-config.json"
+        format: "json"
+        fields:
+          - name: "profile"
+            label: "Profile Details"
+            widget: "object"
+            fields:
+              - { name: "name", label: "Full Name", widget: "string" }
+              - { name: "greeting", label: "Greeting", widget: "string" }
+              - { name: "primary_title", label: "Primary Title", widget: "string" }
+              - { name: "tagline", label: "Tagline", widget: "string" }
+              - { name: "short_intro", label: "Short Intro", widget: "text" }
+              - { name: "location", label: "Location", widget: "string" }
+              - { name: "profile_image", label: "Profile Image Path", widget: "string", default: "assets/images/profile.jpg" }
+              - { name: "resume_path", label: "Resume PDF Path", widget: "string", default: "assets/resume/Aditya_Sharma.pdf" }
+
+  - name: "projects"
+    label: "Projects"
+    files:
+      - name: "projects_json"
+        label: "Portfolio Projects (data/projects.json)"
+        file: "data/projects.json"
+        format: "json"
+        fields:
+          - name: "items"
+            label: "Projects"
+            widget: "list"
+            fields:
+              - { name: "id", label: "ID", widget: "string" }
+              - { name: "title", label: "Title", widget: "string" }
+              - name: "category"
+                label: "Primary Category"
+                widget: "select"
+                options: ["SQL", "Python", "Power BI", "Tableau", "Excel", "Data Analytics"]
+              - { name: "description", label: "Description", widget: "text" }
+              - { name: "image", label: "Image Path", widget: "string", required: false }
+              - { name: "technologies", label: "Technologies", widget: "list", default: [] }
+              - { name: "github_url", label: "GitHub URL", widget: "string", required: false }
+              - { name: "demo_url", label: "Live Demo URL", widget: "string", required: false }
+              - { name: "featured", label: "Featured", widget: "boolean", default: false }
+              - { name: "published", label: "Published", widget: "boolean", default: true }
